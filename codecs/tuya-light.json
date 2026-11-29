@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/listing.schema.json",
+  "id": "tuya-light",
+  "name": "Tuya Smart Light",
+  "vendor": "Tuya",
+  "description": "Tuya Wi-Fi bulbs and strips over the local protocol 3.3: on, off, brightness, white temperature and colour, with the key from a Smart Life sign-in.",
+  "kinds": ["light"],
+  "repo": "The1TrueJoe/pulzr-tuya",
+  "ref": "v1.0.0",
+  "commit": "0ff0e3ce0a33754e8c220b2ac63ad5c748e9c07a",
+  "path": "types/light",
+  "maintainers": ["The1TrueJoe"]
+}

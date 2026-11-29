@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A problem with a listed codec
+    url: https://github.com/pulzar-net/community-ip-codecs#reporting-a-problem
+    about: Report it on the codec's own repository; Pulzr's Report Problem opens it there for you.

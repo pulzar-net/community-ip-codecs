@@ -1,0 +1,9 @@
+name: A listing
+description: Something about this index itself, not about one codec
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+    validations:
+      required: true
