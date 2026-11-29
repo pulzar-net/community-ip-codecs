@@ -4,10 +4,15 @@
   "name": "Tuya Smart Plug",
   "vendor": "Tuya",
   "description": "Tuya Wi-Fi plugs over the local protocol 3.3: on, off and metering, with the key from a Smart Life sign-in.",
-  "kinds": ["plug"],
+  "kinds": [
+    "plug"
+  ],
   "repo": "The1TrueJoe/pulzr-tuya",
-  "ref": "v1.0.0",
-  "commit": "0ff0e3ce0a33754e8c220b2ac63ad5c748e9c07a",
+  "ref": "v1.0.1",
+  "commit": "6f299c16fcfdfb1198de12e892e7c92e7d0a07fa",
   "path": "types/plug",
-  "maintainers": ["The1TrueJoe"]
+  "logo": "logo.svg",
+  "maintainers": [
+    "The1TrueJoe"
+  ]
 }
