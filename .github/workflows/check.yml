@@ -12,8 +12,8 @@ jobs:
   listings:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.13'
       - run: pip install jsonschema==4.25.1
@@ -28,7 +28,7 @@ jobs:
       PULZR_CODEC: v0.1.0
       GITHUB_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: curl -fsSL "https://github.com/pulzar-net/pulzr-codec/releases/download/${PULZR_CODEC}/pulzr-codec-${PULZR_CODEC}-x86_64-unknown-linux-gnu.tar.gz" | tar xz -C "${RUNNER_TEMP}"
       - name: pulzr-codec test, each listing
         run: |
