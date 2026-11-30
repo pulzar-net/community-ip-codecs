@@ -58,8 +58,11 @@ into it, so a plug's codec does not carry a light's. pulzr-tuya is one.
    }
    ```
 
-4. CI checks it (`python tools/check.py codecs/acme-plug.json`; `pip install
-   jsonschema` first). A maintainer reviews the codec itself and merges.
+4. CI checks it: `python tools/check.py codecs/acme-plug.json` (`pip install
+   jsonschema` first) holds the listing to the repository, and
+   [`pulzr-codec test`](https://oss.pulzr.net/pulzr-codec/testing) runs the
+   package's examples at the pinned commit. A maintainer reviews the codec
+   itself and merges.
 
 An agent connected to Pulzr over MCP can do all of this with you: find the
 device on a gateway's LAN, read its web UI, capture its traffic, write and

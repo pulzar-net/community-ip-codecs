@@ -15,9 +15,10 @@ What it holds a listing to, beyond the schema:
   device.json names resolves to a tag with a pulzr-library.json.
 - A logo, when given, is there and at most 64 KB.
 
-Pulzr runs the package's examples in its own codec runtime when a listing is
-imported; this script needs nothing but Python and the network. Set
-GITHUB_TOKEN to avoid the API's anonymous rate limit.
+The package's examples are not run here: CI's examples job runs them with
+pulzr-codec test, and Pulzr again when a listing is imported. This script needs
+nothing but Python and the network. Set GITHUB_TOKEN to avoid the API's
+anonymous rate limit.
 """
 
 import json
