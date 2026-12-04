@@ -8,8 +8,8 @@
     "plug"
   ],
   "repo": "The1TrueJoe/pulzr-tuya",
-  "ref": "v1.0.1",
-  "commit": "6f299c16fcfdfb1198de12e892e7c92e7d0a07fa",
+  "ref": "v1.0.2",
+  "commit": "35a9ac7728bb68169bad24a707ae9ce346750099",
   "path": "types/plug",
   "logo": "logo.svg",
   "maintainers": [
