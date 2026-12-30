@@ -1,0 +1,14 @@
+{
+  "$schema": "../schema/listing.schema.json",
+  "id": "starlink-dish",
+  "name": "Starlink Dish",
+  "vendor": "Starlink",
+  "description": "A Starlink dish beyond a gateway's wired uplink, over its local gRPC API: status, alerts, obstruction, reboot, stow.",
+  "kinds": ["uplink", "satellite"],
+  "repo": "pulzar-net/pulzr-starlink",
+  "ref": "v0.1.0",
+  "commit": "4e3b64934370bb15060e7b63b59f4d62cb7cf959",
+  "path": ".",
+  "tested": false,
+  "maintainers": ["The1TrueJoe"]
+}

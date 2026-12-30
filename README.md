@@ -10,6 +10,7 @@ this index and offers every listing in its Device Library, under IP.
 |---|---|---|
 | [Tuya Smart Plug](codecs/tuya-plug.json) | [The1TrueJoe/pulzr-tuya](https://github.com/The1TrueJoe/pulzr-tuya) | plug |
 | [Tuya Smart Light](codecs/tuya-light.json) | [The1TrueJoe/pulzr-tuya](https://github.com/The1TrueJoe/pulzr-tuya) | light |
+| [Starlink Dish](codecs/starlink-dish.json) (untested) | [pulzar-net/pulzr-starlink](https://github.com/pulzar-net/pulzr-starlink) | uplink, satellite |
 
 ## How it fits together
 
@@ -71,7 +72,10 @@ test the codec, and draft the listing.
 ### What review looks for
 
 - It does what the listing says, on a real device (say which in the pull
-  request).
+  request). One written without the device, against its documented protocol
+  and a mock, may be listed with `"tested": false`: Pulzr shows it as
+  **Untested**, and its README says so first. Drop the flag in a later pull
+  request once someone has run it on a device.
 - Every request goes where the device's own protocol goes. Hosts beyond the
   LAN are only those `device.json` lists in `cloud.hosts`, and only what the
   device needs (a vendor's sign-in for its local key, not telemetry).
